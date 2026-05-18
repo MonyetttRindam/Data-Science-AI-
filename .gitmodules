@@ -19,3 +19,6 @@
 [submodule "Project Bootcamp/Project-Bootcamp-Kelas.com"]
 	path = Project Bootcamp/Project-Bootcamp-Kelas.com
 	url = https://github.com/MonyetttRindam/Project-Bootcamp-Kelas.com.git
+[submodule "Machine Learning/Prediksi-Keterlambatan-Pengiriman"]
+	path = Machine Learning/Prediksi-Keterlambatan-Pengiriman
+	url = https://github.com/MonyetttRindam/Prediksi-Keterlambatan-Pengiriman.git
