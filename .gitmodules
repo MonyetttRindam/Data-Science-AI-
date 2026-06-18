@@ -22,3 +22,6 @@
 [submodule "Machine Learning/Prediksi-Keterlambatan-Pengiriman"]
 	path = Machine Learning/Prediksi-Keterlambatan-Pengiriman
 	url = https://github.com/MonyetttRindam/Prediksi-Keterlambatan-Pengiriman.git
+[submodule "Machine Learning/ckd-severity-staging"]
+	path = Machine Learning/ckd-severity-staging
+	url = https://github.com/MonyetttRindam/ckd-severity-staging.git
